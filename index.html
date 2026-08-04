@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kelas 12 TKJ A - Landing Page</title>
+    <style>
+        /* Inline styling – works without external CSS */
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        .hero {
+            background: #0066cc; /* primary color */
+            color: #fff;
+            text-align: center;
+            padding: 100px 20px;
+        }
+        .hero h1 { font-size: 2.8rem; margin-bottom: .5rem; }
+        .hero p { font-size: 1.2rem; margin-bottom: 1rem; }
+        .cta-button {
+            display: inline-block;
+            background-color: #28a745;
+            color: #fff;
+            padding: .7rem 1.4rem;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+        .cta-button:hover { background-color: #218838; }
+        .section { padding: 40px 20px; max-width: 1000px; margin: 0 auto; }
+        .section h2 { margin-bottom: 1.5rem; font-size: 2rem; text-align: center; }
+        .info-grid { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+        .info-card {
+            flex: 1 1 260px;
+            background: #fff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        .info-card h3 { margin-top: 0; font-size: 1.4rem; }
+        .gallery { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+        .gallery img { width: 200px; height: 150px; object-fit: cover; border-radius: 4px; }
+        footer { text-align: center; padding: 20px; background: #222; color: #fff; font-size: .9rem; }
+    </style>
+</head>
+<body>
+    <header class="hero">
+        <h1>Kelas 12 TKJ A</h1>
+        <p>Selamat datang di halaman resmi kelas 12 Teknik Komputer dan Jaringan (TKJ) A.</p>
+        <a href="#info" class="cta-button">Lihat Detail</a>
+    </header>
+
+    <section id="info" class="section">
+        <h2>Informasi Kelas</h2>
+        <div class="info-grid">
+            <div class="info-card">
+                <h3>Wali Kelas</h3>
+                <p>Pak Budi Santoso, S.Kom.
+                <br>Email: budi.santoso@sekolah.id</p>
+            </div>
+            <div class="info-card">
+                <h3>Jadwal Pelajaran</h3>
+                <ul>
+                    <li>Senin – Rabu: 07.30 – 12.00</li>
+                    <li>Kamis – Jumat: 07.30 – 13.30</li>
+                </ul>
+            </div>
+            <div class="info-card">
+                <h3>Mata Pelajaran Utama</h3>
+                <ul>
+                    <li>Jaringan Komputer</li>
+                    <li>Instalasi & Perawatan PC</li>
+                    <li>Pemrograman Dasar</li>
+                    <li>Keamanan Sistem</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Galeri Kelas</h2>
+        <div class="gallery">
+            <!-- Placeholder images – replace with actual photos -->
+            <img src="https://via.placeholder.com/200x150?text=Kelas+12+TKJ+A+1" alt="Foto Kelas 1" />
+            <img src="https://via.placeholder.com/200x150?text=Kelas+12+TKJ+A+2" alt="Foto Kelas 2" />
+            <img src="https://via.placeholder.com/200x150?text=Kelas+12+TKJ+A+3" alt="Foto Kelas 3" />
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Sekolah Menengah Kejuruan - Semua hak dilindungi.</p>
+    </footer>
+</body>
+</html>
